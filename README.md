@@ -13,8 +13,9 @@ the cat.
 
 ## What it does
 
-`main.py` validates `entry.png` (1024x1024 JPEG, under the
-1 MiB cap) and copies it to `/output/entry.png`. Four
+`main.py` validates `entry.png` (square 1024x1024 JPEG, under
+the 1 MiB cap, dimensions read from the header with the
+standard library only) and copies it to `/output/entry.png`. Four
 composition families were generated and scored in shuffled
 independent passes; two fix rounds added the pawprint evidence
 trail and then the slipped halo, and the final version won the
